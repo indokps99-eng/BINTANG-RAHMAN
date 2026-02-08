@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>MIKE STERN WAZOWSKI</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background: #111;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .produk {
+            background: white;
+            border-radius: 10px;
+            padding: 15px;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .produk img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .produk h3 {
+            margin: 10px 0 5px;
+        }
+
+        .harga {
+            color: green;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 10px 15px;
+            background: green;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        .btn:hover {
+            background: darkgreen;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Toko Baju BINTANG</h1>
+    <p>Fashion simpel & nyaman</p>
+</header>
+
+<div class="container">
+    <div class="produk">
+        <img src="images/baju1.jpg" alt="Kaos Polos Hitam">
+        <h3>Kaos Polos Hitam</h3>
+        <p class="harga">Rp 75.000</p>
+        <a class="btn" href="https://wa.me/6281234567890">Beli</a>
+    </div>
+
+    <div class="produk">
+        <img src="images/baju2.jpg" alt="Kaos Polos Putih">
+        <h3>Kaos Polos Putih</h3>
+        <p class="harga">Rp 75.000</p>
+        <a class="btn" href="https://wa.me/6281234567890">Beli</a>
+    </div>
+
+    <div class="produk">
+        <img src="images/memek3.jpg" alt="Hoodie Abu">
+        <h3>Hoodie Abu</h3>
+        <p class="harga">Rp 150.000</p>
+        <a class="btn" href="https://wa.me/6281234567890">Beli</a>
+    </div>
+</div>
+
+</body>
+</html>
